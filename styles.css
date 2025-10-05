@@ -1,0 +1,518 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: inter;
+}
+html,
+body {
+  min-height: 100vh;
+  min-width: 100vw;
+  overflow-x: auto;
+}
+
+.container-fluid {
+  padding: 0;
+}
+.navbar-brand {
+  width: 154.49px;
+  margin-right: 166.01px;
+}
+.navbar-custom,
+.hero,
+.achievements,
+.customers,
+.card-cud,
+.f-demo {
+  background-color: #f5f7fa;
+}
+.navbar-nav {
+  width: 588px;
+  margin-right: 124.5px;
+}
+.logo-text,
+.fd-text {
+  color: #263238;
+}
+.navbar-custom .navbar-nav .nav-link {
+  padding-left: 0;
+  padding-right: 2px;
+}
+.navbar-nav .nav-item .nav-link,
+.achievements-par {
+  color: #18191f;
+}
+.btn-sec-custom,
+.hero-header span,
+.achievements-header span,
+.p-name,
+.c-more span {
+  color: #4caf4f;
+}
+.btn-prm-custom {
+  letter-spacing: 0.074px;
+  white-space: nowrap;
+  background-color: #4caf4f;
+}
+.btn-prm-custom:hover {
+  background-color: green;
+}
+.btn.btn-prm-custom:active,
+.btn.btn-sec-custom:active {
+  color: white;
+  background-color: darkgreen;
+  border-radius: 8px;
+  transform: scale(0.97);
+}
+.btn.btn-sec-custom:active {
+  color: black;
+  outline: 2.5px solid #4caf4f;
+  background-color: transparent;
+}
+.btn-sec-custom,
+.btn-prm-custom {
+  padding: 10px 20px;
+  height: 40px;
+  border: none;
+  font-size: 14px;
+}
+.buttons-custom {
+  margin-top: 14px;
+  margin-bottom: 14px;
+  width: 182px;
+  gap: 16px;
+}
+
+.home {
+  margin-bottom: 42px;
+  gap: 40px;
+}
+.btn-big {
+  height: 52px;
+  letter-spacing: 0.1325px;
+  border-radius: 4px;
+  padding: 14px 32px;
+  font-size: 16px;
+}
+.home-pic {
+  margin: 96px 0;
+}
+.hero {
+  gap: 104px;
+}
+.hero .container {
+  width: 657px;
+}
+.hero-header {
+  font-size: 64px;
+  letter-spacing: 2.5px;
+  color: #4d4d4d;
+}
+.hero-par,
+.unlock-par,
+.c-name {
+  margin-bottom: 32px;
+  color: #717171;
+}
+.home-header,
+.unlock-header,
+.achievements-header,
+.cu h2 {
+  font-size: 36px;
+  line-height: 44px;
+  letter-spacing: 1.175px;
+  color: #4d4d4d;
+}
+.home-par,
+.d-label,
+.content-text,
+.cu p {
+  color: #717171;
+}
+.clients-row {
+  padding: 25px 0;
+  gap: 136px;
+}
+.logo-slot {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card-custom {
+  width: 299px;
+  box-shadow: 0px 2px 4px 0px #abbed133;
+  border: none;
+}
+.c-title-custom,
+.details h5 {
+  font-size: 28px;
+  line-height: 36px;
+  color: #4d4d4d;
+}
+.c-text-custom,
+.unlock-par,
+.company-info p,
+.company-links p,
+.supd input {
+  font-size: 14px;
+  line-height: 20px;
+  color: #717171;
+}
+.card-1 {
+  margin-left: 72px;
+}
+.card-2 .c-text-custom {
+  margin: 0 29.5px;
+}
+.card-3 {
+  margin-right: 72px;
+  box-shadow: 0px 2px 4px 0px #abbed133;
+}
+
+.body {
+  margin-bottom: 94.6px;
+  gap: 48px;
+}
+.unlock {
+  gap: 49px;
+}
+.unlock .container {
+  width: 661px;
+}
+.achievements {
+  gap: 72px;
+}
+.calendar {
+  gap: 49.47px;
+}
+.customers {
+  height: 390px;
+  gap: 78px;
+}
+.c-img {
+  box-shadow: 0px 8px 16px 0px #abbed166;
+}
+.unlock-par {
+  width: 601px;
+}
+.rows,
+.heading {
+  width: 540px;
+}
+.counts {
+  gap: 30px;
+}
+.counts div {
+  width: 255px;
+}
+.rows {
+  margin: 64px 0;
+  gap: 40px;
+}
+.content {
+  width: 748px;
+}
+.p-name,
+.card-cud h5,
+.company-links h5 {
+  line-height: 28px;
+}
+.c-name {
+  color: #89939e;
+}
+.c-logos {
+  gap: 41px;
+}
+.c-logos .logo-slot {
+  justify-content: start;
+}
+.c {
+  gap: 32px;
+}
+.c-more {
+  text-decoration: none;
+}
+.c-more:active {
+  text-decoration: #4caf4f underline;
+}
+.c-more span {
+  line-height: 28px;
+  letter-spacing: 0.31px;
+  white-space: nowrap;
+}
+.card-cud {
+  width: 317px;
+  bottom: -79.2268529981625px;
+  box-shadow: 0px 2px 4px 0px #abbed133;
+  border: none;
+}
+.community-updates {
+  margin-bottom: 80px;
+}
+
+.f-demo {
+  padding: 32px 0;
+}
+.fd-text {
+  margin-bottom: 32px;
+  font-size: 64px;
+  line-height: 76px;
+}
+.f-company {
+  padding: 64px 165px;
+  background-color: #263238;
+}
+.company-links {
+  gap: 30px;
+}
+.company-info {
+  width: 350px;
+}
+.company-info span {
+  letter-spacing: 2.0225px;
+}
+.company-info a {
+  height: 29.67px;
+}
+.company-info a,
+.company-info p:not([class]) {
+  margin-bottom: 40px;
+}
+.company-info p,
+.company-links p {
+  margin: 0;
+  color: #f5f7fa;
+}
+.clc,
+.cls {
+  width: 160px;
+}
+.company-links div {
+  gap: 12px;
+}
+.company-links h5 {
+  margin-bottom: 12px;
+}
+.ie input {
+  width: 202px;
+  border: none;
+  background-color: transparent;
+}
+.ie:has(input:focus) {
+  outline: none;
+  border: 2px solid #4caf4f;
+  border-radius: 8px;
+  box-shadow: 0 0 0 3px rgba(76, 175, 79, 0.25);
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+input::placeholder {
+  color: #d9dbe1;
+}
+.company-links .ie {
+  width: 255px;
+  height: 40px;
+  margin-top: 24px;
+  border-radius: 8px;
+  background-color: #4b555c;
+}
+input:focus {
+  outline: none;
+}
+.f-company img,
+.company-links p {
+  cursor: pointer;
+}
+
+@media (max-width: 991px) and (min-width: 768px) {
+  .navbar-collapse {
+    text-align: center;
+  }
+  .navbar-collapse ul {
+    width: 100%;
+    padding-left: 0;
+  }
+  .navbar-collapse .nav-item {
+    display: inline-block;
+    margin: 0.5rem 0;
+  }
+  section .container,
+  footer .container {
+    width: 90% !important;
+    padding: 0 1rem;
+  }
+  .hero .container {
+    flex-direction: column !important;
+    text-align: center !important;
+    max-width: 90%;
+    margin: 0 auto;
+    gap: 2rem !important;
+    padding: 2rem 1rem !important;
+  }
+  .home-pic {
+    margin: 0 auto !important;
+    max-width: 80%;
+    height: auto !important;
+  }
+  .d-flex {
+    flex-wrap: wrap !important;
+    gap: 2rem !important;
+    justify-content: center;
+  }
+  .card,
+  .card-1,
+  .card-2,
+  .card-3 {
+    flex-wrap: wrap;
+    max-width: 45% !important;
+    margin-bottom: 2rem !important;
+  }
+  .card-1,
+  .card-3 {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+  .card-custom {
+    width: 90% !important;
+  }
+  .clients-row {
+    flex-wrap: wrap !important;
+    justify-content: center;
+    gap: 3rem !important;
+  }
+  .customers {
+    height: 35rem;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center;
+    padding: 3rem 1rem !important;
+  }
+  .customers .content {
+    width: 70% !important;
+  }
+  .customers img {
+    max-width: 200px !important;
+    height: auto !important;
+    margin-bottom: 1.5rem;
+  }
+  .cu img {
+    width: 90% !important;
+    position: static !important;
+    height: auto !important;
+  }
+  .card-cud {
+    width: 80% !important;
+    position: static !important;
+    margin: 1.5rem auto !important;
+    bottom: auto !important;
+  }
+  .f-company {
+    flex-direction: column !important;
+    text-align: center !important;
+    padding: 2rem 1rem !important;
+  }
+  .company-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+  }
+  .company-links {
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 2rem !important;
+  }
+  .social-links {
+    justify-content: center !important;
+    margin-top: 1rem;
+  }
+  .ie input {
+    width: 70% !important;
+  }
+}
+
+@media (max-width: 767px) {
+  section .container,
+  footer .container {
+    width: 100% !important;
+    padding: 0 1rem;
+  }
+  .hero .container {
+    text-align: center !important;
+    padding: 0 1rem;
+  }
+  .home-pic,
+  .unlock,
+  .achievements,
+  .row,
+  .calendar .container,
+  .unlock-par,
+  .f-demo {
+    max-width: 80%;
+    height: auto;
+    justify-content: center;
+  }
+  .d-flex,
+  .d-grid {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 1.5rem !important;
+  }
+  .card,
+  .card-1,
+  .card-2,
+  .card-3 {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    width: 90% !important;
+  }
+  .clients-row {
+    flex-wrap: wrap !important;
+    justify-content: center;
+    gap: 1.5rem !important;
+  }
+  .customers {
+    height: auto !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    padding: 2rem 1rem !important;
+  }
+  .customers .content {
+    width: 90% !important;
+  }
+  .customers img {
+    max-width: 150px !important;
+    height: auto !important;
+    margin-bottom: 1rem;
+  }
+  .c-more {
+    justify-content: center !important;
+  }
+  footer.f-company {
+    flex-direction: column !important;
+    text-align: center;
+    gap: 2rem !important;
+  }
+  .company-links {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 2rem;
+  }
+  .supd {
+    text-align: center !important;
+  }
+  .social-links {
+    justify-content: center !important;
+    margin-top: 1rem;
+  }
+  .ie {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 0.5rem;
+  }
+  .ie input {
+    width: 100% !important;
+    margin-bottom: 0.5rem;
+  }
+}
